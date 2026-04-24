@@ -4,7 +4,7 @@
 GET {{baseUrl}}/api/tasks
 
 ###
-GET {{baseUrl}}/api/tasks?completed=true
+GET {{baseUrl}}/api/tasks?completed=false
 
 ###
 GET {{baseUrl}}/api/tasks?completed=true
